@@ -1,0 +1,8 @@
+series_id,first_period_catalogued,last_period_catalogued,aggregation,denominator,comparison_rule,pcviewed_source
+cpu_legacy,2012,2024,historical table,CPU share,Legacy series; verify scope and source by year before joining to client series.,https://pcviewed.com/amd-vs-intel-cpu-market-share/
+cpu_client,2025,2026 Q3,mean of quarterly percentages,client x86 unit shipments,Desktop and notebook combined. Partial-year average ends in Q3.,https://pcviewed.com/amd-vs-intel-cpu-market-share/
+cpu_overall,2026 Q3,2026 Q3,quarterly snapshot,overall x86 unit shipments,"Selected comparison point. Broader than client CPUs, including embedded and semi-custom.",https://pcviewed.com/amd-vs-intel-cpu-market-share/
+cpu_forecast,2026,2030,modeled projection,predicted CPU share,"Keep separate from observed shipments, including overlapping 2026 observations.",https://pcviewed.com/amd-vs-intel-cpu-market-share/
+gpu_aib,2010,2026 Q2,mean of available quarterly percentages,desktop discrete graphics add-in board shipments,2026 covers two quarters. Retain revision vintage and allow for other vendors.,https://pcviewed.com/nvidia-vs-amd-discrete-gpu-market-share/
+dram_legacy,2014,2021,published rounded annual values,global DRAM vendor revenue,Source series uses rounded percentages. Preserve original precision.,https://pcviewed.com/dram-market-share/
+dram_weighted,2022,2026 Q2,weighted by quarterly market revenue,global DRAM vendor revenue,2026 covers two quarters. A simple average can distort the result.,https://pcviewed.com/dram-market-share/
